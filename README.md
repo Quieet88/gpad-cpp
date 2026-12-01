@@ -88,9 +88,9 @@ systemctl --user reload gpad-cpp   # or: kill -HUP $(pidof gpad-cpp)
 A broken config is ignored and the running one stays active. See
 [`config.example.toml`](config.example.toml).
 
-Actions: `BTN_LEFT`, `BTN_RIGHT`, `BTN_MIDDLE`, any `KEY_*`, combinations like
-`KEY_LEFTALT+KEY_TAB`, or `none`. Pad names: `BTN_A/B/X/Y`, `LB/RB/LT/RT`,
-`SELECT/START/MODE`, `THUMBL/THUMBR`, `DPAD_*`.
+Actions: `BTN_LEFT`, `BTN_RIGHT`, `BTN_MIDDLE`, `BTN_SIDE`, `BTN_EXTRA`, any
+`KEY_*`, combinations like `KEY_LEFTALT+KEY_TAB`, or `none`. Pad names:
+`BTN_A/B/X/Y`, `LB/RB/LT/RT`, `SELECT/START/MODE`, `THUMBL/THUMBR`, `DPAD_*`.
 
 PlayStation uses the same positional names: `BTN_A` = Cross, `BTN_B` = Circle,
 `BTN_X` = Square, `BTN_Y` = Triangle; `LB/RB` = L1/R1; `LT/RT` = L2/R2.

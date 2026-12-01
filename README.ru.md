@@ -87,9 +87,9 @@ systemctl --user reload gpad-cpp   # или: kill -HUP $(pidof gpad-cpp)
 Битый конфиг игнорируется, работает прежний. Пример —
 [`config.example.toml`](config.example.toml).
 
-Действия: `BTN_LEFT`, `BTN_RIGHT`, `BTN_MIDDLE`, любые `KEY_*`, сочетания вида
-`KEY_LEFTALT+KEY_TAB` или `none`. Имена кнопок: `BTN_A/B/X/Y`, `LB/RB/LT/RT`,
-`SELECT/START/MODE`, `THUMBL/THUMBR`, `DPAD_*`.
+Действия: `BTN_LEFT`, `BTN_RIGHT`, `BTN_MIDDLE`, `BTN_SIDE`, `BTN_EXTRA`, любые
+`KEY_*`, сочетания вида `KEY_LEFTALT+KEY_TAB` или `none`. Имена кнопок:
+`BTN_A/B/X/Y`, `LB/RB/LT/RT`, `SELECT/START/MODE`, `THUMBL/THUMBR`, `DPAD_*`.
 
 PlayStation использует те же позиционные имена: `BTN_A` — Cross, `BTN_B` —
 Circle, `BTN_X` — Square, `BTN_Y` — Triangle; `LB/RB` — L1/R1; `LT/RT` — L2/R2.
