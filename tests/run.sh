@@ -53,6 +53,14 @@ else
         printf '%s\n' "default config: scroll deadzone is not 0.10"
         status=1
     }
+    grep -q '^LB[[:space:]]*=[[:space:]]*"KEY_LEFTSHIFT"' "$default_cfg" || {
+        printf '%s\n' "default config: LB is not Shift"
+        status=1
+    }
+    grep -q '^THUMBR[[:space:]]*=[[:space:]]*"KEY_KPPLUS"' "$default_cfg" || {
+        printf '%s\n' "default config: THUMBR is not KP_PLUS"
+        status=1
+    }
 fi
 
 # PlayStation mapping: mock DS3 (digital triggers, HAT) and DualSense

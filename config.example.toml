@@ -49,6 +49,8 @@ notify  = true    # desktop notification on toggle
 [buttons]
 RT = "BTN_LEFT"
 RB = "BTN_RIGHT"
+LB = "KEY_LEFTSHIFT"
+LT = "KEY_LEFTCTRL"
 
 MODE      = "KEY_LEFTMETA"  # 8BitDo "home" button -> Super
 START     = "KEY_TAB"
@@ -61,9 +63,7 @@ DPAD_RIGHT = "KEY_RIGHT"
 BTN_A = "KEY_ENTER"
 BTN_B = "KEY_ESC"
 BTN_X = "KEY_LEFTALT+KEY_TAB"
+BTN_Y = "BTN_MIDDLE"
 
-# Examples:
-# LT     = "BTN_MIDDLE"     # middle mouse button
-# THUMBR = "KEY_ENTER"
-# THUMBL = "KEY_ESC"
-# BTN_A  = "KEY_SPACE"
+THUMBL = "KEY_MINUS"   # also part of the pause combo
+THUMBR = "KEY_KPPLUS"  # also part of the pause combo

@@ -66,11 +66,14 @@ systemctl --user enable --now gpad-cpp
 | Right stick            | Pointer             |
 | Left stick             | Scroll              |
 | RT / RB                | Left / right click  |
+| LB / LT                | Shift / Ctrl        |
 | MODE                   | Super               |
 | START / SELECT         | Tab / Space         |
 | D-pad                  | Arrow keys          |
 | A / B                  | Enter / Escape      |
 | X                      | Alt+Tab             |
+| Y                      | Middle click        |
+| L3 / R3                | Minus / Plus        |
 | L3 + R3 (hold)         | Pause / resume      |
 
 While paused the daemon emits nothing. With `grab = false` (default) games still
@@ -103,6 +106,8 @@ Scrolling:
 mode = "touchpad"  # default: smooth gesture
 # mode = "wheel"   # REL_WHEEL / REL_HWHEEL
 ```
+
+Switch `mode` live; the virtual devices are recreated automatically.
 
 ## Testing
 

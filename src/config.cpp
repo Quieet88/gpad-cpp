@@ -60,6 +60,8 @@ notify  = true    # desktop notification on toggle
 [buttons]
 RT = "BTN_LEFT"
 RB = "BTN_RIGHT"
+LB = "KEY_LEFTSHIFT"
+LT = "KEY_LEFTCTRL"
 
 MODE      = "KEY_LEFTMETA"  # 8BitDo "home" button -> Super
 START     = "KEY_TAB"
@@ -72,11 +74,10 @@ DPAD_RIGHT = "KEY_RIGHT"
 BTN_A = "KEY_ENTER"
 BTN_B = "KEY_ESC"
 BTN_X = "KEY_LEFTALT+KEY_TAB"
+BTN_Y = "BTN_MIDDLE"
 
-# Examples:
-# LT     = "BTN_MIDDLE"
-# THUMBR = "KEY_ENTER"
-# THUMBL = "KEY_ESC"
+THUMBL = "KEY_MINUS"
+THUMBR = "KEY_KPPLUS"
 )";
 
 // Обрезает комментарий '#' вне кавычек.
@@ -301,11 +302,14 @@ Config Config::defaults() {
     Config c;
     c.buttons = {
         {"RT", "BTN_LEFT"},       {"RB", "BTN_RIGHT"},
+        {"LB", "KEY_LEFTSHIFT"},  {"LT", "KEY_LEFTCTRL"},
         {"MODE", "KEY_LEFTMETA"}, {"START", "KEY_TAB"},
         {"SELECT", "KEY_SPACE"},  {"DPAD_UP", "KEY_UP"},
         {"DPAD_DOWN", "KEY_DOWN"}, {"DPAD_LEFT", "KEY_LEFT"},
         {"DPAD_RIGHT", "KEY_RIGHT"}, {"BTN_A", "KEY_ENTER"},
         {"BTN_B", "KEY_ESC"},     {"BTN_X", "KEY_LEFTALT+KEY_TAB"},
+        {"BTN_Y", "BTN_MIDDLE"},  {"THUMBL", "KEY_MINUS"},
+        {"THUMBR", "KEY_KPPLUS"},
     };
     c.toggle.combo = {"THUMBL", "THUMBR"};
     return c;

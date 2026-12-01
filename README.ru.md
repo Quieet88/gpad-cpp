@@ -65,11 +65,14 @@ systemctl --user enable --now gpad-cpp
 | Правый стик       | Курсор             |
 | Левый стик        | Прокрутка          |
 | RT / RB           | ЛКМ / ПКМ          |
+| LB / LT           | Shift / Ctrl       |
 | MODE              | Super              |
 | START / SELECT    | Tab / Пробел       |
 | Крестовина        | Стрелки            |
 | A / B             | Enter / Escape     |
 | X                 | Alt+Tab            |
+| Y                 | Средняя кнопка     |
+| L3 / R3           | Минус / Плюс       |
 | L3 + R3 (удержать)| Пауза / продолжить |
 
 В паузе демон ничего не шлёт. При `grab = false` (по умолчанию) игры видят
@@ -102,6 +105,8 @@ Circle, `BTN_X` — Square, `BTN_Y` — Triangle; `LB/RB` — L1/R1; `LT/RT` —
 mode = "touchpad"  # по умолчанию: плавный жест
 # mode = "wheel"   # REL_WHEEL / REL_HWHEEL
 ```
+
+`mode` можно менять на лету — виртуальные устройства пересоздаются автоматически.
 
 ## Тесты
 
