@@ -1,0 +1,9 @@
+# Build output
+/gpad-cpp
+*.o
+*.d
+*.log
+
+# Python
+__pycache__/
+*.pyc
